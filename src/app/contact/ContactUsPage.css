@@ -1,0 +1,641 @@
+.contact-page {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-page .container {
+  padding: 100px 0;
+}
+
+/* Page Heading Section */
+.page-heading-section {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  margin: 0;
+  padding: 0;
+  background-image: url('/JS Car Wash Images/bg-page-title1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.page-heading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.page-heading-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.page-heading-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+}
+
+@media (min-width: 900px) {
+  .page-heading-section {
+    height: 400px;
+  }
+
+  .page-heading-title {
+    font-size: 4rem;
+  }
+}
+
+.contact-page::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(211, 47, 47, 0.3),
+    transparent
+  );
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Contact Info Section */
+.contact-info-section {
+  margin-bottom: 80px;
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .contact-info-section {
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+}
+
+.contact-info-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  padding: 24px 20px;
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-info-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #1e3a8a 0%, #475569 100%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.contact-info-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12),
+    0 0 0 1px rgba(211, 47, 47, 0.1);
+  border-color: rgba(211, 47, 47, 0.3);
+}
+
+.contact-info-card:hover::before {
+  transform: scaleX(1);
+}
+
+.contact-icon {
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  color: #1e3a8a;
+}
+
+.contact-icon i {
+  display: block;
+}
+
+.contact-info-card:hover .contact-icon {
+  transform: scale(1.1);
+  color: #0f172a;
+}
+
+.contact-info-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-info-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 8px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-info-value {
+  font-size: 0.9375rem;
+  color: #666;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+  line-height: 1.5;
+}
+
+.contact-link {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+  color: #0f172a;
+  text-decoration: underline;
+}
+
+/* Branches Section */
+.branches-section {
+  margin-bottom: 80px;
+}
+
+.branches-header {
+  text-align: center;
+  margin-bottom: 48px;
+  position: relative;
+  padding-bottom: 24px;
+}
+
+.branches-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #1e3a8a 0%, #475569 100%);
+  border-radius: 2px;
+}
+
+.branches-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 12px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.branches-subtitle {
+  font-size: 1.125rem;
+  color: #666;
+  margin: 0;
+}
+
+.branches-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+@media (min-width: 992px) {
+  .branches-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+.branch-card {
+  background: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.branch-card:hover {
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.branch-header {
+  padding: 32px 32px 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.branch-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin: 0 0 8px 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+}
+
+.branch-subtitle {
+  font-size: 1rem;
+  color: #666;
+  margin: 0;
+  font-weight: 600;
+}
+
+.branch-info {
+  padding: 24px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #f0f0f0;
+  flex-wrap: wrap;
+}
+
+.branch-address {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #666;
+  font-size: 0.9375rem;
+  flex: 1;
+  min-width: 200px;
+}
+
+.branch-address i {
+  color: #1e3a8a;
+  font-size: 1.125rem;
+  flex-shrink: 0;
+}
+
+.branch-actions {
+  flex-shrink: 0;
+}
+
+.branch-directions-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+.branch-directions-btn:hover {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(30, 58, 138, 0.35);
+}
+
+.branch-directions-btn i {
+  font-size: 1rem;
+}
+
+.branch-map {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+.branch-map-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .branch-map {
+    height: 500px;
+  }
+}
+
+/* Contact Form Section */
+.contact-form-section {
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.contact-form-header {
+  text-align: center;
+  margin-bottom: 56px;
+  position: relative;
+  padding-bottom: 32px;
+}
+
+.contact-form-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #1e3a8a 0%, #475569 100%);
+  border-radius: 2px;
+}
+
+.contact-form-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 12px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-form-subtitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 16px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+}
+
+.contact-form-description {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+}
+
+.contact-form {
+  background: #ffffff;
+  padding: 56px;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-form::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #1e3a8a 0%, #475569 100%);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .form-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 8px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 18px 24px;
+  font-size: 1rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+  color: #1e3a8a;
+  background: #f8f9fa;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  outline: none;
+}
+
+.form-input:hover,
+.form-textarea:hover {
+  background: #ffffff;
+  border-color: rgba(211, 47, 47, 0.2);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: #1e3a8a;
+  box-shadow: 0 0 0 4px rgba(211, 47, 47, 0.1);
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: #999;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 150px;
+  line-height: 1.6;
+}
+
+.form-submit-button {
+  width: 100%;
+  padding: 18px 40px;
+  background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(211, 47, 47, 0.3);
+  margin-top: 8px;
+}
+
+.form-submit-button:hover {
+  background: linear-gradient(135deg, #0f172a 0%, #0f172a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(211, 47, 47, 0.4);
+}
+
+.form-submit-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(211, 47, 47, 0.3);
+}
+
+/* Basic responsive tweaks */
+@media (max-width: 767px) {
+  .contact-page .container {
+    padding: 60px 0;
+  }
+
+  .page-heading-section {
+    height: 250px;
+    margin-top: 70px;
+  }
+
+  .page-heading-title {
+    font-size: 2rem;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-info-card {
+    padding: 16px 12px;
+  }
+
+  .branch-map {
+    height: 350px;
+  }
+
+  .contact-form {
+    padding: 40px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-page .container {
+    padding: 40px 0;
+  }
+
+  .page-heading-section {
+    height: 200px;
+    margin-top: 60px;
+  }
+
+  .page-heading-title {
+    font-size: 1.5rem;
+  }
+
+  .branches-section {
+    margin-bottom: 40px;
+  }
+
+  .branch-map {
+    height: 300px;
+  }
+
+  .contact-form-section {
+    max-width: 100%;
+    padding: 0 12px;
+  }
+}
+
+.dark-mode .contact-page {
+  background: linear-gradient(180deg, #0a0a0a 0%, #0f0f0f 100%) !important;
+  color: #ffffff;
+}
+
+.dark-mode .contact-form {
+  background-color: #1a1a1a !important;
+  border-color: #3a3a3a !important;
+}
+
+.dark-mode .form-input,
+.dark-mode .form-textarea {
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+  border-color: #3a3a3a !important;
+}
+
+.dark-mode .form-input::placeholder,
+.dark-mode .form-textarea::placeholder {
+  color: #888 !important;
+}
+
+.dark-mode .branches-title,
+.dark-mode .branches-subtitle,
+.dark-mode .contact-form-title,
+.dark-mode .contact-form-subtitle {
+  color: #ffffff !important;
+}
+
+

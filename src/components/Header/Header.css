@@ -1,0 +1,354 @@
+/* Home Header Section - Three Column Layout */
+.home-header-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 80px 1fr 400px;
+  background: #ffffff;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  z-index: 1;
+}
+
+/* Left Sidebar */
+.home-header-left-sidebar {
+  background: #1A1D29;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 0;
+  position: relative;
+}
+
+.home-header-sidebar-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  transform: rotate(180deg);
+}
+
+.home-header-sidebar-chevron {
+  color: #ffffff;
+  font-size: 1.25rem;
+  transform: rotate(90deg);
+}
+
+/* Main Content Area */
+.home-header-main-content {
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.home-header-logo-section {
+  margin-bottom: 20px;
+  z-index: 2;
+}
+
+.home-header-logo {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+.home-header-company-name {
+  text-align: center;
+  margin-bottom: 30px;
+  z-index: 2;
+}
+
+.home-header-js {
+  font-size: 5rem;
+  font-weight: 800;
+  color: #000000;
+  margin: 0;
+  line-height: 1;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.home-header-tagline {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 10px 0 0 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.home-header-car-container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.home-header-car-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.2));
+}
+
+.home-header-book-btn {
+  background: #1e3a8a;
+  color: #ffffff;
+  padding: 18px 60px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  z-index: 2;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.home-header-book-btn:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(30, 58, 138, 0.4);
+}
+
+/* Right Sidebar */
+.home-header-right-sidebar {
+  background: #1A1D29;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  color: #ffffff;
+}
+
+.home-header-dealers-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  align-self: flex-end;
+  margin-bottom: 40px;
+  transition: color 0.3s ease;
+}
+
+.home-header-dealers-link:hover {
+  color: #2563eb;
+}
+
+.home-header-right-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-header-right-line {
+  width: 2px;
+  height: 60px;
+  background: #ffffff;
+  margin-bottom: 30px;
+}
+
+.home-header-right-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 30px 0;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.home-header-right-description {
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 40px 0;
+  flex: 1;
+}
+
+.home-header-video-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.home-header-video-btn {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-header-video-btn:hover {
+  background: #1e3a8a;
+  border-color: #2563eb;
+  transform: scale(1.1);
+}
+
+.home-header-video-icon {
+  font-size: 1.5rem;
+  margin-left: 4px;
+}
+
+.home-header-video-text {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.home-header-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: auto;
+}
+
+.home-header-nav-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-header-nav-btn:hover {
+  background: #1e3a8a;
+  border-color: #2563eb;
+}
+
+.home-header-nav-counter {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .home-header-section {
+    grid-template-columns: 60px 1fr 350px;
+  }
+
+  .home-header-right-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .home-header-section {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .home-header-left-sidebar {
+    display: none;
+  }
+
+  .home-header-right-sidebar {
+    order: 3;
+    padding: 40px 20px;
+  }
+
+  .home-header-main-content {
+    order: 1;
+    padding: 60px 20px;
+  }
+
+  .home-header-js {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-header-main-content {
+    padding: 40px 15px;
+  }
+
+  .home-header-js {
+    font-size: 2.5rem;
+  }
+
+  .home-header-tagline {
+    font-size: 0.75rem;
+  }
+
+  .home-header-book-btn {
+    padding: 14px 40px;
+    font-size: 0.875rem;
+  }
+
+  .home-header-right-sidebar {
+    padding: 30px 15px;
+  }
+
+  .home-header-right-title {
+    font-size: 1.5rem;
+  }
+
+  .home-header-right-description {
+    font-size: 0.875rem;
+  }
+
+  .home-header-video-btn {
+    width: 60px;
+    height: 60px;
+  }
+
+  .home-header-video-icon {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-header-js {
+    font-size: 2rem;
+  }
+
+  .home-header-logo {
+    width: 80px;
+  }
+
+  .home-header-book-btn {
+    padding: 12px 30px;
+    font-size: 0.75rem;
+  }
+
+  .home-header-right-title {
+    font-size: 1.25rem;
+  }
+}

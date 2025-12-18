@@ -1,0 +1,1395 @@
+/* AboutPage.css */
+
+.about-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Page Heading Section */
+.page-heading-section {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  margin: 0;
+  padding: 0;
+  background-image: url('/JS Car Wash Images/bg-page-title1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.page-heading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.page-heading-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.page-heading-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+@media (min-width: 900px) {
+  .page-heading-section {
+    height: 400px;
+  }
+
+  .page-heading-title {
+    font-size: 4rem;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  min-height: 400px;
+  overflow: hidden;
+}
+
+@media (min-width: 900px) {
+  .hero-section {
+    height: 65vh;
+    min-height: 550px;
+  }
+}
+
+.hero-background-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  filter: blur(2px);
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.hero-car-container {
+  position: absolute;
+  bottom: -12%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150%;
+  max-width: 2400px;
+  height: auto;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+@media (min-width: 900px) {
+  .hero-car-container {
+    bottom: -8%;
+    width: 140%;
+  }
+}
+
+.hero-car-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 40px rgba(0, 0, 0, 0.6));
+}
+
+.hero-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background: linear-gradient(to bottom, transparent, #ffffff);
+  z-index: 4;
+}
+
+/* Benefit of Service Section */
+.benefit-section {
+  background-color: #ffffff;
+  background-image: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.02) 2px, rgba(0,0,0,0.02) 4px);
+  padding: 48px 0;
+}
+
+@media (min-width: 900px) {
+  .benefit-section {
+    padding: 80px 0;
+  }
+}
+
+.benefit-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+  .benefit-image-container {
+    max-width: 80%;
+  }
+
+  .benefit-image {
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 900px) {
+  .benefit-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+
+  .benefit-image-container {
+    max-width: 100%;
+  }
+}
+
+.benefit-image-wrapper {
+  width: 100%;
+}
+
+.benefit-image-container {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.benefit-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.benefit-text-wrapper {
+  width: 100%;
+}
+
+.benefit-heading {
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.benefit-subtitle {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  text-align: left;
+}
+
+@media (min-width: 900px) {
+  .benefit-subtitle {
+    font-size: 0.875rem;
+    margin-bottom: 12px;
+  }
+}
+
+.benefit-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #000;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  text-align: left;
+}
+
+@media (min-width: 900px) {
+  .benefit-title {
+    font-size: 2.5rem;
+  }
+}
+
+.benefit-title-accent {
+  color: #1e3a8a;
+}
+
+.benefit-lines {
+  display: flex;
+  justify-content: flex-start;
+  gap: 6px;
+  margin-top: 8px;
+  margin-bottom: 24px;
+}
+
+.benefit-line {
+  width: 30px;
+  height: 2px;
+  background-color: #000;
+}
+
+.benefit-line-red {
+  background-color: #1e3a8a;
+}
+
+.benefit-text {
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 16px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+@media (min-width: 900px) {
+  .benefit-text {
+    font-size: 1rem;
+    margin-bottom: 24px;
+  }
+}
+
+.benefit-quote {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000;
+  font-style: italic;
+  line-height: 1.6;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+@media (min-width: 900px) {
+  .benefit-quote {
+    font-size: 1.125rem;
+  }
+}
+
+/* About JS Car Wash Section */
+.about-js-section {
+  background-color: #ffffff;
+  padding: 48px 0;
+}
+
+@media (min-width: 900px) {
+  .about-js-section {
+    padding: 80px 0;
+  }
+}
+
+.about-js-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .about-js-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+}
+
+.about-js-text-wrapper {
+  width: 100%;
+}
+
+.about-js-heading {
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.about-js-subtitle {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  text-align: left;
+}
+
+@media (min-width: 900px) {
+  .about-js-subtitle {
+    font-size: 0.875rem;
+    margin-bottom: 12px;
+  }
+}
+
+.about-js-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #000;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  text-align: left;
+}
+
+@media (min-width: 900px) {
+  .about-js-title {
+    font-size: 2.5rem;
+  }
+}
+
+.about-js-title-accent {
+  color: #1e3a8a;
+}
+
+.about-js-lines {
+  display: flex;
+  justify-content: flex-start;
+  gap: 6px;
+  margin-top: 8px;
+  margin-bottom: 24px;
+}
+
+.about-js-line {
+  width: 30px;
+  height: 2px;
+  background-color: #000;
+}
+
+.about-js-line-red {
+  background-color: #1e3a8a;
+}
+
+.about-js-description {
+  margin-bottom: 32px;
+}
+
+.about-js-description p {
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: #000;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  margin: 0 0 16px 0;
+}
+
+@media (min-width: 900px) {
+  .about-js-description p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+}
+
+.about-js-contact {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.about-js-contact-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.about-js-contact-icon svg {
+  width: 24px;
+  height: 24px;
+  color: #ffffff;
+}
+
+.about-js-contact-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-js-contact-label {
+  font-size: 0.875rem;
+  color: #1e3a8a;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.about-js-contact-phone {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #000;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+@media (min-width: 900px) {
+  .about-js-contact-phone {
+    font-size: 1.25rem;
+  }
+}
+
+.about-js-images-wrapper {
+  width: 100%;
+  position: relative;
+}
+
+.about-js-images-container {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 900px) {
+  .about-js-images-container {
+    min-height: 500px;
+  }
+}
+
+.about-js-image-single {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.about-js-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Benefits Section with Car Image */
+.benefits-section {
+  padding: 48px 0;
+}
+
+@media (min-width: 900px) {
+  .benefits-section {
+    padding: 80px 0;
+  }
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .car-wireframe-img {
+    max-width: 250px;
+  }
+}
+
+@media (min-width: 900px) {
+  .benefits-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 48px;
+  }
+
+  .car-wireframe-img {
+    max-width: 400px;
+  }
+}
+
+.benefits-column {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+@media (min-width: 900px) {
+  .benefits-column {
+    gap: 40px;
+  }
+}
+
+.feature-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.feature-icon-container {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.feature-icon {
+  font-size: 2rem;
+  color: #ffffff;
+  display: block;
+}
+
+.feature-title {
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #000;
+  font-size: 1.125rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  text-align: left;
+  margin-top: 0;
+}
+
+@media (min-width: 900px) {
+  .feature-icon {
+    font-size: 2.25rem;
+  }
+
+  .feature-title {
+    font-size: 1.25rem;
+  }
+}
+
+.feature-description {
+  font-size: 0.875rem;
+  color: #000;
+  line-height: 1.7;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  text-align: left;
+  margin: 0;
+}
+
+@media (min-width: 900px) {
+  .feature-description {
+    font-size: 0.9375rem;
+  }
+}
+
+.car-wireframe-wrapper {
+  width: 100%;
+}
+
+.car-wireframe-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 32px 0;
+}
+
+@media (min-width: 900px) {
+  .car-wireframe-container {
+    padding: 48px 0;
+  }
+}
+
+.car-wireframe-img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+  filter: opacity(0.9);
+}
+
+@media (min-width: 900px) {
+  .car-wireframe-img {
+    max-width: 400px;
+  }
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .page-heading-section {
+    height: 300px;
+  }
+
+  .page-heading-title {
+    font-size: 2.5rem;
+  }
+
+  .container {
+    padding: 0 30px;
+  }
+
+  .benefit-section,
+  .about-js-section,
+  .benefits-section {
+    padding: 60px 0;
+  }
+
+  .benefit-content,
+  .about-js-content {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 1346px) {
+  .page-heading-section {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-heading-section {
+    height: 250px;
+    margin-top: 70px;
+  }
+
+  .page-heading-title {
+    font-size: 2rem;
+  }
+
+  .about-js-section {
+    padding: 40px 0;
+  }
+
+  .about-js-heading {
+    margin-bottom: 24px;
+  }
+
+  .about-js-subtitle {
+    font-size: 0.7rem;
+    margin-bottom: 6px;
+  }
+
+  .about-js-title {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+  }
+
+  .about-js-lines {
+    margin-top: 6px;
+    margin-bottom: 20px;
+  }
+
+  .about-js-description p {
+    font-size: 0.875rem;
+    margin-bottom: 12px;
+  }
+
+  .about-js-contact {
+    margin-top: 24px;
+    gap: 12px;
+  }
+
+  .about-js-contact-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .about-js-contact-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .about-js-contact-phone {
+    font-size: 1.125rem;
+  }
+
+  .about-js-images-container {
+    min-height: 300px;
+  }
+
+  .about-js-images-wrapper {
+    display: none !important;
+  }
+
+  .home-red-banner-section,
+  .home-dark-banner-section {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+
+  .benefit-section {
+    padding: 40px 0;
+  }
+
+  .benefit-content {
+    gap: 24px;
+  }
+
+  .benefit-heading {
+    margin-bottom: 24px;
+  }
+
+  .benefit-subtitle {
+    font-size: 0.6875rem;
+    margin-bottom: 8px;
+  }
+
+  .benefit-title {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+  }
+
+  .benefit-lines {
+    margin-top: 6px;
+    margin-bottom: 20px;
+  }
+
+  .benefit-line {
+    width: 25px;
+    height: 2px;
+  }
+
+  .benefit-text {
+    font-size: 0.875rem;
+    margin-bottom: 12px;
+  }
+
+  .benefit-quote {
+    font-size: 0.9375rem;
+  }
+
+  .benefits-section {
+    padding: 40px 0;
+  }
+
+  .benefits-grid {
+    gap: 24px;
+  }
+
+  .benefits-column {
+    gap: 24px;
+  }
+
+  .feature-icon-container {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 16px;
+  }
+
+  .feature-icon {
+    font-size: 1.75rem;
+  }
+
+  .feature-title {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .feature-description {
+    font-size: 0.8125rem;
+  }
+
+  .car-wireframe-container {
+    padding: 24px 0;
+  }
+
+  .car-wireframe-img {
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-heading-section {
+    height: 200px;
+    margin-top: 60px;
+  }
+
+  .page-heading-title {
+    font-size: 1.5rem;
+  }
+
+  .about-js-section {
+    padding: 30px 0;
+  }
+
+  .about-js-heading {
+    margin-bottom: 20px;
+  }
+
+  .about-js-subtitle {
+    font-size: 0.65rem;
+    margin-bottom: 4px;
+  }
+
+  .about-js-title {
+    font-size: 1.25rem;
+    margin-bottom: 4px;
+  }
+
+  .about-js-lines {
+    margin-top: 4px;
+    margin-bottom: 16px;
+  }
+
+  .about-js-description p {
+    font-size: 0.8125rem;
+    margin-bottom: 10px;
+  }
+
+  .about-js-contact {
+    margin-top: 20px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .about-js-contact-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .about-js-contact-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .about-js-contact-phone {
+    font-size: 1rem;
+  }
+
+  .about-js-images-container {
+    min-height: 250px;
+  }
+
+  .benefit-section {
+    padding: 30px 0;
+  }
+
+  .benefit-content {
+    gap: 20px;
+  }
+
+  .benefit-heading {
+    margin-bottom: 20px;
+  }
+
+  .benefit-subtitle {
+    font-size: 0.625rem;
+    margin-bottom: 6px;
+  }
+
+  .benefit-title {
+    font-size: 1.25rem;
+    margin-bottom: 4px;
+  }
+
+  .benefit-lines {
+    margin-top: 4px;
+    margin-bottom: 16px;
+    gap: 4px;
+  }
+
+  .benefit-line {
+    width: 20px;
+    height: 2px;
+  }
+
+  .benefit-text {
+    font-size: 0.8125rem;
+    margin-bottom: 10px;
+  }
+
+  .benefit-quote {
+    font-size: 0.875rem;
+  }
+
+  .benefits-section {
+    padding: 30px 0;
+  }
+
+  .benefits-grid {
+    gap: 20px;
+  }
+
+  .benefits-column {
+    gap: 20px;
+  }
+
+  .feature-icon-container {
+    width: 45px;
+    height: 45px;
+    margin-bottom: 12px;
+  }
+
+  .feature-icon {
+    font-size: 1.5rem;
+  }
+
+  .feature-title {
+    font-size: 0.9375rem;
+    margin-bottom: 8px;
+  }
+
+  .feature-description {
+    font-size: 0.75rem;
+  }
+
+  .car-wireframe-container {
+    padding: 20px 0;
+  }
+
+  .car-wireframe-img {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 414px) {
+  .page-heading-section {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 375px) {
+  .page-heading-section {
+    margin-top: 0;
+  }
+}
+
+/* Shared Banner Styles */
+.home-red-banner-section,
+.home-dark-banner-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-red-banner-container,
+.home-dark-banner-container {
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-red-banner,
+.home-dark-banner {
+  padding: 6px 0;
+  position: relative;
+  width: 98%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-red-banner {
+  margin: 0;
+}
+
+.home-red-banner::before,
+.home-dark-banner::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 1;
+}
+
+.home-red-banner::after,
+.home-dark-banner::after {
+  content: '';
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 1;
+}
+
+.home-red-banner-inner,
+.home-dark-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  width: 100%;
+}
+
+.home-red-banner-scroll,
+.home-dark-banner-scroll {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+}
+
+.home-red-banner-scroll-content,
+.home-dark-banner-scroll-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.home-red-banner-star,
+.home-dark-banner-star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+  animation: starZoom 2s ease-in-out infinite;
+}
+
+.home-red-banner-star svg,
+.home-dark-banner-star svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+@keyframes starZoom {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+.home-red-banner-text,
+.home-dark-banner-text {
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  display: inline-block;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Red Banner Section */
+.home-red-banner-section {
+  z-index: 5;
+}
+
+.home-red-banner {
+  background-color: #1e3a8a;
+  z-index: 2;
+  clip-path: polygon(30px 0, calc(100% - 30px) 0, 100% 50%, calc(100% - 30px) 100%, 30px 100%, 0 50%);
+}
+
+.home-red-banner::before,
+.home-red-banner::after {
+  background-color: #64748b;
+}
+
+.home-red-banner-scroll-content {
+  animation: scrollRightToLeft 30s linear infinite;
+}
+
+@keyframes scrollRightToLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.home-red-banner-star {
+  color: #64748b;
+}
+
+.home-red-banner-text {
+  color: #64748b;
+}
+
+/* Dark Grey Banner Section */
+.home-dark-banner-section {
+  padding: 0 0 60px 0;
+  margin-top: -80px;
+  z-index: 3;
+  overflow: visible !important;
+}
+
+/* Hide banner sections on mobile */
+@media (max-width: 768px) {
+  .home-red-banner-section,
+  .home-dark-banner-section {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+}
+
+.home-dark-banner-container {
+  overflow: visible !important;
+  z-index: 3;
+}
+
+.home-dark-banner {
+  background-color: #424242;
+  margin: 0 auto;
+  width: calc(98% + 10px);
+  transform: rotate(-9deg);
+  transform-origin: center;
+  left: auto;
+  right: auto;
+  z-index: 3;
+  position: relative;
+  clip-path: polygon(30px 0, calc(100% - 30px) 0, 100% 50%, calc(100% - 30px) 100%, 30px 100%, 0 50%);
+}
+
+.home-dark-banner::before,
+.home-dark-banner::after {
+  background-color: #b0b0b0;
+}
+
+.home-dark-banner-inner {
+  z-index: 4;
+}
+
+.home-dark-banner-scroll-content {
+  animation: scrollLeftToRight 30s linear infinite;
+}
+
+@keyframes scrollLeftToRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.home-dark-banner-star {
+  color: #b0b0b0;
+}
+
+.home-dark-banner-text {
+  color: #b0b0b0;
+}
+
+@media (min-width: 768px) {
+  .home-red-banner,
+  .home-dark-banner {
+    padding: 8px 0;
+  }
+
+  .home-red-banner {
+    margin: 0;
+    clip-path: polygon(40px 0, calc(100% - 40px) 0, 100% 50%, calc(100% - 40px) 100%, 40px 100%, 0 50%);
+  }
+
+  .home-red-banner::before,
+  .home-dark-banner::before {
+    top: 10px;
+  }
+
+  .home-red-banner::after,
+  .home-dark-banner::after {
+    bottom: 10px;
+  }
+
+  .home-red-banner-scroll-content,
+  .home-dark-banner-scroll-content {
+    gap: 25px;
+  }
+
+  .home-red-banner-star svg,
+  .home-dark-banner-star svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .home-red-banner-text,
+  .home-dark-banner-text {
+    font-size: 2.25rem;
+    letter-spacing: 2.5px;
+    line-height: 1.4;
+  }
+
+  .home-dark-banner {
+    margin: 0 auto !important;
+    width: calc(98% + 15px);
+    left: auto;
+    right: auto;
+    clip-path: polygon(40px 0, calc(100% - 40px) 0, 100% 50%, calc(100% - 40px) 100%, 40px 100%, 0 50%);
+  }
+}
+
+@media (min-width: 1024px) {
+  .home-red-banner,
+  .home-dark-banner {
+    padding: 10px 0;
+  }
+
+  .home-red-banner {
+    margin: 0;
+    clip-path: polygon(50px 0, calc(100% - 50px) 0, 100% 50%, calc(100% - 50px) 100%, 50px 100%, 0 50%);
+  }
+
+  .home-red-banner::before,
+  .home-dark-banner::before {
+    top: 12px;
+  }
+
+  .home-red-banner::after,
+  .home-dark-banner::after {
+    bottom: 12px;
+  }
+
+  .home-red-banner-scroll-content,
+  .home-dark-banner-scroll-content {
+    gap: 30px;
+  }
+
+  .home-red-banner-star svg,
+  .home-dark-banner-star svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .home-red-banner-text,
+  .home-dark-banner-text {
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    line-height: 1.4;
+  }
+
+  .home-dark-banner {
+    margin: 0 auto !important;
+    width: calc(98% + 20px);
+    left: auto;
+    right: auto;
+    clip-path: polygon(50px 0, calc(100% - 50px) 0, 100% 50%, calc(100% - 50px) 100%, 50px 100%, 0 50%);
+  }
+}
+
+.dark-mode .about-page {
+  background-color: #0a0a0a !important;
+  color: #ffffff;
+}
+
+.dark-mode .about-section,
+.dark-mode .about-content-section,
+.dark-mode .about-features-section,
+.dark-mode .about-team-section,
+.dark-mode .about-values-section,
+.dark-mode .benefit-section,
+.dark-mode .about-js-section,
+.dark-mode .hero-section {
+  background-color: #0a0a0a !important;
+  color: #ffffff;
+}
+
+.dark-mode .hero-gradient {
+  background: linear-gradient(to bottom, transparent, #0a0a0a) !important;
+}
+
+.dark-mode .about-title,
+.dark-mode .about-subtitle,
+.dark-mode .section-title,
+.dark-mode .feature-title,
+.dark-mode .team-member-name,
+.dark-mode .value-title,
+.dark-mode .benefit-title,
+.dark-mode .benefit-subtitle,
+.dark-mode .about-js-title,
+.dark-mode .about-js-subtitle,
+.dark-mode .about-js-heading {
+  color: #ffffff !important;
+}
+
+.dark-mode .about-description,
+.dark-mode .about-text,
+.dark-mode .feature-description,
+.dark-mode .team-member-role,
+.dark-mode .value-description,
+.dark-mode .benefit-text,
+.dark-mode .benefit-quote,
+.dark-mode .about-js-description,
+.dark-mode .about-js-description p {
+  color: #e5e5e5 !important;
+}
+
+.dark-mode .about-card,
+.dark-mode .feature-card,
+.dark-mode .team-card,
+.dark-mode .value-card,
+.dark-mode .feature-block,
+.dark-mode .benefit-image-container {
+  background-color: #1a1a1a !important;
+  border-color: #3a3a3a;
+}
+
+.dark-mode .about-card:hover,
+.dark-mode .feature-card:hover,
+.dark-mode .team-card:hover,
+.dark-mode .value-card:hover {
+  background-color: #2a2a2a !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+.dark-mode .about-js-contact-label,
+.dark-mode .about-js-contact-phone {
+  color: #ffffff !important;
+}
+
+.dark-mode p,
+.dark-mode span,
+.dark-mode div,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6 {
+  color: #ffffff;
+}
+
+.dark-mode .benefit-line {
+  background-color: #ffffff !important;
+}
+
+

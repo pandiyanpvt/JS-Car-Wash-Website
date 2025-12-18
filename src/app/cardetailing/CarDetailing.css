@@ -1,0 +1,375 @@
+.car-detailing-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Page Heading Section */
+.page-heading-section {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  margin: 0;
+  padding: 0;
+  background-image: url('/JS Car Wash Images/bg-page-title1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 0;
+}
+
+.page-heading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.6) 0%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+}
+
+.page-heading-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.page-heading-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* Pricing Section */
+.car-detailing-pricing-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.pricing-subtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 10px 0;
+}
+
+.pricing-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 20px 0;
+  text-transform: uppercase;
+}
+
+.pricing-title-red {
+  color: #1e3a8a;
+}
+
+.pricing-lines {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.pricing-lines span {
+  width: 60px;
+  height: 3px;
+  background-color: #1e3a8a;
+  display: block;
+}
+
+/* Pricing Cards Grid */
+.pricing-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pricing-card {
+  background-color: #f5f5f5;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-card-header {
+  margin-bottom: 20px;
+}
+
+.pricing-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.pricing-price-suffix {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #475569;
+}
+
+.pricing-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.pricing-book-btn {
+  width: 100%;
+  padding: 14px 20px;
+  background-color: #424242;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.pricing-book-btn:hover {
+  background-color: #212121;
+}
+
+.pricing-features {
+  margin-top: 20px;
+}
+
+.pricing-features-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0 0 15px 0;
+  text-transform: uppercase;
+}
+
+.pricing-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pricing-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 0.875rem;
+  color: #333333;
+}
+
+.pricing-check-icon {
+  font-size: 1.125rem;
+  color: #1e3a8a;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-heading-title {
+    font-size: 2rem;
+  }
+
+  .pricing-title {
+    font-size: 2rem;
+  }
+
+  .pricing-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .pricing-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .pricing-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .pricing-card {
+    padding: 20px;
+  }
+
+  .pricing-price {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-heading-section {
+    height: 200px;
+    margin-top: 70px;
+  }
+
+  .page-heading-title {
+    font-size: 1.5rem;
+  }
+
+  .pricing-title {
+    font-size: 1.5rem;
+  }
+
+  .car-detailing-pricing-section {
+    padding: 40px 0;
+  }
+
+  .pricing-header {
+    margin-bottom: 40px;
+  }
+
+  .pricing-subtitle {
+    font-size: 0.75rem;
+  }
+
+  .pricing-lines {
+    gap: 6px;
+    margin-top: 12px;
+  }
+
+  .pricing-lines span {
+    width: 40px;
+    height: 2px;
+  }
+
+  .pricing-cards-grid {
+    gap: 16px;
+  }
+
+  .pricing-card {
+    padding: 16px;
+  }
+
+  .pricing-price {
+    font-size: 1.75rem;
+  }
+
+  .pricing-price-suffix {
+    font-size: 0.875rem;
+  }
+
+  .pricing-card-title {
+    font-size: 1.125rem;
+    line-height: 1.3;
+  }
+
+  .pricing-book-btn {
+    padding: 12px 16px;
+    font-size: 0.875rem;
+    margin-bottom: 20px;
+  }
+
+  .pricing-features-title {
+    font-size: 0.9375rem;
+    margin-bottom: 12px;
+  }
+
+  .pricing-feature-item {
+    padding: 6px 0;
+    font-size: 0.8125rem;
+  }
+
+  .pricing-check-icon {
+    font-size: 1rem;
+  }
+}
+
+.dark-mode .car-detailing-page {
+  background-color: #0a0a0a !important;
+  color: #ffffff;
+}
+
+.dark-mode .car-detailing-pricing-section {
+  background-color: #0a0a0a !important;
+}
+
+.dark-mode .pricing-title,
+.dark-mode .pricing-subtitle {
+  color: #ffffff !important;
+}
+
+.dark-mode .pricing-title-red {
+  color: #1e3a8a;
+}
+
+.dark-mode .pricing-card {
+  background-color: #1a1a1a !important;
+  border-color: #3a3a3a;
+}
+
+.dark-mode .pricing-card:hover {
+  background-color: #2a2a2a !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+.dark-mode .pricing-price,
+.dark-mode .pricing-card-title,
+.dark-mode .pricing-features-title {
+  color: #ffffff !important;
+}
+
+.dark-mode .pricing-price-suffix {
+  color: #b0b0b0 !important;
+}
+
+.dark-mode .pricing-feature-item {
+  color: #ffffff !important;
+}
+
+.dark-mode .pricing-book-btn {
+  background-color: #1e3a8a !important;
+  color: #ffffff !important;
+}
+
+.dark-mode .pricing-book-btn:hover {
+  background-color: #0f172a !important;
+}
+
+

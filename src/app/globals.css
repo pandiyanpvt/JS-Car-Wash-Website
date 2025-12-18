@@ -1,0 +1,318 @@
+/* Global CSS Variables for JS Car Wash Website */
+:root {
+  --background: rgb(10, 25, 47);
+  --foreground: rgb(255, 255, 255);
+  --card: rgb(10, 25, 47);
+  --card-foreground: rgb(255, 255, 255);
+  --popover: rgb(10, 25, 47);
+  --popover-foreground: rgb(255, 255, 255);
+  --primary: rgb(59, 130, 246);
+  --primary-foreground: rgb(255, 255, 255);
+  --secondary: rgb(100, 116, 139);
+  --secondary-foreground: rgb(255, 255, 255);
+  --muted: rgb(30, 41, 59);
+  --muted-foreground: rgb(148, 163, 184);
+  --accent: rgb(30, 41, 59);
+  --accent-foreground: rgb(255, 255, 255);
+  --destructive: rgb(30, 58, 138);
+  --destructive-foreground: rgb(255, 255, 255);
+  --border: rgb(30, 41, 59);
+  --input: rgb(30, 41, 59);
+  --ring: rgb(59, 130, 246);
+  --radius: 0.5rem;
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 10, 25, 47;
+  --background-end-rgb: 10, 25, 47;
+  
+  /* JS Car Wash Brand Colors */
+  --brand-primary: #1e3a8a;
+  --brand-red: #2563eb;
+  --brand-dark: #1A1D29;
+  --brand-light-gray: #f5f5f5;
+  --brand-gray: #666666;
+  --brand-dark-gray: #333333;
+}
+
+/* Dark Mode Variables */
+.dark {
+  --background: rgb(10, 25, 47);
+  --foreground: rgb(255, 255, 255);
+  --card: rgb(15, 23, 42);
+  --card-foreground: rgb(255, 255, 255);
+  --popover: rgb(15, 23, 42);
+  --popover-foreground: rgb(255, 255, 255);
+  --primary: rgb(59, 130, 246);
+  --primary-foreground: rgb(255, 255, 255);
+  --secondary: rgb(100, 116, 139);
+  --secondary-foreground: rgb(255, 255, 255);
+  --muted: rgb(30, 41, 59);
+  --muted-foreground: rgb(148, 163, 184);
+  --accent: rgb(30, 41, 59);
+  --accent-foreground: rgb(255, 255, 255);
+  --destructive: rgb(30, 58, 138);
+  --destructive-foreground: rgb(255, 255, 255);
+  --border: rgb(30, 41, 59);
+  --input: rgb(30, 41, 59);
+  --ring: rgb(59, 130, 246);
+}
+
+/* Reset and Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-color: var(--border);
+}
+
+html {
+  background: #ffffff;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+}
+
+body {
+  color: var(--foreground);
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Smooth scroll for all scrollable containers */
+[data-scroll-container],
+.scroll-container,
+.scrollable,
+.mobile-menu-overlay,
+.modelshow-popup,
+.mobile-menu-content,
+.home-page-container,
+.home-main-content {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Utility Classes */
+.inputField {
+  padding: 0.25rem 1.25rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #d1d5db;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.inputField:focus {
+  outline: none;
+  box-shadow: none;
+  border-bottom-color: var(--brand-primary);
+}
+
+/* Container Utility */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+/* Home Page Styles - Removed to avoid conflict with HomePage.css */
+
+/* Global Scroll Navbar (non-home pages) */
+.global-navbar-container {
+  position: relative;
+  z-index: 1200;
+}
+
+/* Shared Hamburger Button Styles - Same design as HomePage */
+.global-navbar-hamburger,
+.global-sidebar-hamburger {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10000;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.global-navbar-hamburger:hover,
+.global-sidebar-hamburger:hover {
+  background-color: rgba(255, 255, 255, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transform: scale(1.05);
+}
+
+.global-navbar-hamburger:active,
+.global-sidebar-hamburger:active {
+  transform: scale(0.95);
+}
+
+.global-navbar-hamburger .hamburger-icon,
+.global-sidebar-hamburger .hamburger-icon {
+  width: 24px;
+  height: 24px;
+  stroke: #000000;
+  stroke-width: 2;
+}
+
+/* Navbar Hamburger - Show only on screens > 1090px */
+@media (max-width: 1090px) {
+  .global-navbar-hamburger {
+    display: none !important;
+  }
+}
+
+/* Sidebar Hamburger - Show only on screens <= 1090px */
+.global-sidebar-hamburger {
+  display: none; /* Hidden by default */
+}
+
+@media (max-width: 1090px) {
+  .global-sidebar-hamburger {
+    display: flex !important;
+    /* Position below navbar hamburger */
+    top: 80px; /* 20px (top) + 50px (button height) + 10px (gap) */
+    right: 20px;
+  }
+}
+
+.global-scroll-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1200;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0; /* match HomePage navbar wrapper */
+  pointer-events: none; /* let the child handle interactions */
+}
+
+.global-scroll-navbar > * {
+  pointer-events: auto;
+  width: 100%; /* ensure navbar spans full width like HomePage */
+}
+
+/* Use the same .modern-navbar design everywhere; do not override background/blur here */
+.global-scroll-navbar .modern-navbar,
+.global-scroll-navbar .navbar-wrapper {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* Hide navbar wrapper when not scrolling, but keep mobile menu accessible */
+.global-navbar-hidden {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  overflow: visible;
+  z-index: 0;
+}
+
+.global-navbar-hidden .modern-navbar,
+.global-navbar-hidden .navbar-wrapper {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Keep mobile menu overlay accessible even when navbar is hidden */
+.global-navbar-hidden .mobile-menu-overlay,
+.global-navbar-hidden .mobile-menu-backdrop {
+  position: fixed !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  z-index: 9999 !important;
+}
+
+/* Small screens <= 1090px - Hide navbar, show sidebar hamburger */
+@media (max-width: 1090px) {
+  .global-scroll-navbar {
+    display: none !important;
+  }
+
+  .global-scroll-navbar .modern-navbar,
+  .global-scroll-navbar .navbar-wrapper {
+    display: none !important;
+  }
+}
+
+/* Very small screens - Adjust sidebar hamburger position */
+@media (max-width: 712px), (max-height: 712px) {
+  .global-sidebar-hamburger {
+    top: 16px !important;
+    left: 16px !important;
+    right: auto !important;
+    width: 48px !important;
+    height: 48px !important;
+  }
+}
+
+/* Footer Animated Theme */
+.footer-animated {
+  background: linear-gradient(135deg, #0f172a 0%, #111827 40%, #1f2937 100%);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.footer-animated .footer-gradient-layer {
+  position: absolute;
+  inset: -40% -10% auto -10%;
+  height: 120%;
+  background: linear-gradient(120deg, rgba(30, 58, 138, 0.18), rgba(59, 130, 246, 0.18), rgba(16, 185, 129, 0.12));
+  filter: blur(50px);
+  opacity: 0.9;
+  animation: footerGradient 14s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.footer-animated .footer-glow {
+  position: absolute;
+  bottom: -120px;
+  right: -80px;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle at 30% 30%, rgba(30, 58, 138, 0.4), rgba(59, 130, 246, 0));
+  filter: blur(70px);
+  opacity: 0.7;
+  animation: footerPulse 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes footerGradient {
+  0% { transform: translate3d(-10px, -20px, 0) rotate(0deg); }
+  50% { transform: translate3d(10px, 10px, 0) rotate(2deg); }
+  100% { transform: translate3d(-6px, 6px, 0) rotate(-1deg); }
+}
+
+@keyframes footerPulse {
+  0%, 100% { opacity: 0.55; transform: scale(0.95); }
+  50% { opacity: 0.85; transform: scale(1.05); }
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+}
